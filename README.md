@@ -6,6 +6,8 @@ Un proyecto para aprender Rust en equipo desde cero. Ya sabemos programar en C, 
 
 **Acuerdo del equipo** · Escribimos a mano todo el código, incluidas las pruebas. Desactivamos la generación de código con IA. Podemos consultar documentación, discutir diseños y usar los diagnósticos del compilador. Este punto de partida solo contiene documentos.
 
+> **Antes de editar** · No hagan commits ni push directamente a `main`. Creen su propia rama por tarea, incluso para documentación. Abran un pull request y esperen la aprobación de otro integrante. Sigan la [guía de colaboración](CONTRIBUTING.md).
+
 ## Primera sesión · 60 minutos
 
 1. **10 min** · Cada persona comprueba su [entorno](docs/entorno.md) y abre el libro de Rust.
