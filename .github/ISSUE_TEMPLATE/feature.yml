@@ -1,0 +1,32 @@
+name: Nueva funcionalidad
+description: Proponer una tarea de juego o aprendizaje
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+   id: objetivo
+   attributes:
+     label: Objetivo observable
+     description: ¿Qué podrá hacer o comprobar el usuario al terminar?
+     placeholder: Como jugador, quiero...
+   validations:
+     required: true
+  - type: textarea
+   id: rust
+   attributes:
+     label: Concepto de Rust
+     description: ¿Qué concepto queremos practicar?
+   validations:
+     required: true
+  - type: textarea
+   id: aceptacion
+   attributes:
+     label: Criterios de aceptación
+     description: Anota casos normales y límites que demuestren que está listo.
+   validations:
+     required: true
+  - type: textarea
+   id: dependencias
+   attributes:
+     label: Dependencias y preguntas abiertas
+     description: ¿Qué tareas deben terminar antes? ¿Qué falta decidir?
