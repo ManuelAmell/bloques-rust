@@ -1,0 +1,25 @@
+# Bloques en Rust
+
+Un proyecto para aprender Rust en equipo desde cero. Ya sabemos programar en C, C++ y Python. Vamos a aprovechar esa experiencia para entender quién posee cada dato, cuándo podemos modificarlo y cómo expresar las reglas del juego con tipos.
+
+**El reto** es construir un rompecabezas de bloques que caen. En la primera partida intentaremos cerrar tres marcos de 3 × 3 con el centro vacío. Cada marco libera sus ocho casillas. Podemos diseñar nuestras propias piezas y cambiar la meta después de probarla en papel.
+
+**Acuerdo del equipo** · Escribimos a mano todo el código, incluidas las pruebas. Desactivamos la generación de código con IA. Podemos consultar documentación, discutir diseños y usar los diagnósticos del compilador. Este punto de partida solo contiene documentos.
+
+## Primera sesión · 60 minutos
+
+1. **10 min** · Cada persona comprueba su [entorno](docs/entorno.md) y abre el libro de Rust.
+2. **10 min** · Dibujen un tablero pequeño. Marquen una casilla ocupada y una posición fuera del tablero. ¿Qué debería devolver una consulta en cada caso?
+3. **25 min** · Una persona inicializa el paquete en una rama. Cada integrante escribe por su cuenta un ejercicio de coordenadas y compara sus decisiones con el equipo.
+4. **15 min** · Revisen juntos un error del compilador. Anoten qué intentaba proteger y qué cambió en su forma de pensar.
+
+## Recorrido
+
+| Para decidir… | Consulten |
+|---|---|
+| Cómo preparar el equipo y cuándo añadir gráficos | [Entorno y bibliotecas](docs/entorno.md) |
+| Qué estudiar en cada entrega | [Ruta de aprendizaje](docs/ruta.md) |
+| Dónde vive cada dato y qué reglas probar | [Arquitectura y casos de prueba](docs/arquitectura.md) |
+| Cómo repartir tareas y revisar cambios | [Guía de colaboración](CONTRIBUTING.md) |
+
+La primera entrega termina cuando podemos consultar un tablero desde pruebas sin abrir una ventana. La primera partida completa llega al final de la ruta.
