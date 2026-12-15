@@ -28,6 +28,11 @@ Lean la [guía de colaboración](CONTRIBUTING.md) antes de editar. Incluye un ej
 | Cómo preparar el equipo y cuándo añadir gráficos | [Entorno y bibliotecas](docs/entorno.md) |
 | Qué estudiar en cada entrega | [Ruta de aprendizaje](docs/ruta.md) |
 | Dónde vive cada dato y qué reglas probar | [Arquitectura y casos de prueba](docs/arquitectura.md) |
+| Qué aprender y construir en cada etapa | [Hoja de ruta](ROADMAP.md) |
+| Cómo traducir conceptos desde C y C++ | [Rust para programadores](docs/rust-para-cpp.md) |
+| Convenciones y pruebas | [Convenciones](docs/convenciones.md) · [Pruebas](docs/testing.md) |
+| Términos y referencias útiles | [Glosario](docs/glosario.md) · [Recursos](docs/recursos.md) |
+| Por qué elegimos estas herramientas | [Decisiones técnicas](docs/decisiones.md) |
 | Cómo repartir tareas y revisar cambios | [Guía de colaboración](CONTRIBUTING.md) |
 
 La primera entrega termina cuando podemos consultar un tablero desde pruebas sin abrir una ventana. La primera partida completa llega al final de la ruta.
