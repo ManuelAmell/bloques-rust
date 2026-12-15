@@ -23,6 +23,6 @@ La persona encargada del primer cambio ejecutará [`cargo init --bin --vcs none`
 
 **Hasta tener una partida por turnos**, basta la [biblioteca estándar](https://doc.rust-lang.org/std/). Busquen Vec para almacenamiento contiguo, slice para vistas prestadas y Duration para intervalos. Una secuencia fija de piezas permite repetir fallos sin introducir azar.
 
-**Al abrir la ventana**, la propuesta es [Macroquad](https://docs.rs/macroquad/latest/macroquad/). Permite trabajar con figuras simples, teclado y tiempo. Revisen los [requisitos de plataforma](https://github.com/not-fl3/macroquad#readme) y añadan la dependencia con `cargo add macroquad` en una rama propia. Consulten shapes, input, time y window. Distingan una pulsación de una tecla mantenida. Lean la documentación de la versión que resolvió Cargo.
+**Al abrir la ventana**, usaremos [Macroquad](https://docs.rs/macroquad/latest/macroquad/). Permite trabajar con figuras simples, teclado y tiempo. Revisen los [requisitos de plataforma](https://github.com/not-fl3/macroquad#readme) y añadan la dependencia con `cargo add macroquad` en una rama propia. Consulten shapes, input, time y window. Distingan una pulsación de una tecla mantenida. Lean la documentación de la versión que resolvió Cargo.
 
 Antes de incorporar otra biblioteca, escriban qué problema observan, qué ofrece ya la biblioteca estándar y qué dependencia nueva se introduce. Revisen el árbol con `cargo tree`.

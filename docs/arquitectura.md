@@ -2,6 +2,8 @@
 
 Empiecen con un paquete de Cargo. Un paquete agrupa lo que describe Cargo.toml. Un crate es una unidad de compilación y un módulo agrupa nombres y controla su visibilidad. Pueden empezar con un ejecutable y extraer el núcleo a una biblioteca del mismo paquete cuando quieran probarlo desde fuera. Los nombres siguientes describen responsabilidades futuras.
 
+Macroquad se usa en la aplicación y la vista. La aplicación convierte el teclado y el tiempo transcurrido en acciones del juego. La vista traduce las casillas a píxeles. El tablero y la partida usan tipos de Rust independientes de Macroquad.
+
 ## Un ejemplo para acordar las reglas
 
 Prueben en papel una cuadrícula de 8 columnas y 12 filas, con piezas de una y dos casillas. La esquina superior izquierda es el origen. Las columnas crecen hacia la derecha y las filas hacia abajo. En la primera versión las piezas tienen orientación fija.

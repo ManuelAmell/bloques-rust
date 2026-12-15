@@ -6,6 +6,14 @@ Un proyecto para aprender Rust en equipo desde cero. Ya sabemos programar en C, 
 
 **Acuerdo del equipo** · Escribimos a mano todo el código, incluidas las pruebas. Desactivamos la generación de código con IA. Podemos consultar documentación, discutir diseños y usar los diagnósticos del compilador. Este punto de partida solo contiene documentos.
 
+## Stack y colaboración
+
+Usaremos **Rust estable y Macroquad** para el juego 2D. Cargo gestiona dependencias y pruebas. Usaremos rustfmt y Clippy para revisar el código y rust-analyzer en el editor.
+
+> **GitHub Flow** · Creen una rama por tarea desde `main` y abran un pull request hacia `main`. No hagan commits ni push directamente a la rama principal. Esperen la aprobación de otra persona antes de integrar.
+
+Lean la [guía de colaboración](CONTRIBUTING.md) antes de editar. Incluye un ejemplo completo, los nombres de ramas y el proceso de publicación.
+
 ## Primera sesión · 60 minutos
 
 1. **10 min** · Cada persona comprueba su [entorno](docs/entorno.md) y abre el libro de Rust.
