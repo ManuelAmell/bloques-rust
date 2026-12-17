@@ -1,6 +1,5 @@
 use macroquad::color::{BLUE, Color, DARKGRAY, GREEN, ORANGE, PURPLE, RED, SKYBLUE, YELLOW};
 use macroquad::prelude::*;
-
 // Si van a hacer logica, la matriz que contiene los datos del grid que sale en la interfaz
 // es el atributo grid, 0 es vacio cualquier otra cosa no lo es (otras cosas son colores que
 // van en orden de como se construyen abajo en el constructor new()

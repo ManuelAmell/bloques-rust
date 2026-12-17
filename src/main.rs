@@ -1,4 +1,5 @@
 use bloques_rust::grid::Grid;
+use bloques_rust::tetrominos::Tetromino;
 use macroquad::prelude::*;
 
 fn window_conf() -> Conf {
@@ -17,23 +18,13 @@ async fn main() {
         clear_background(bg_color);
 
         let grid = Grid::new();
+        let tetromino = Tetromino::new(5);
         grid.dibujar();
+        tetromino.dibujar();
 
-        draw_text(
-            ">INTERFAZ<",
-            350.,
-            200.,
-            50.,
-            DARKGRAY,
-        );
+        draw_text(">INTERFAZ<", 350., 200., 50., DARKGRAY);
 
-        draw_text(
-            "<- JUEGO",
-            350.,
-            300.,
-            50.,
-            DARKGRAY,
-        );
+        draw_text("<- JUEGO", 350., 300., 50., DARKGRAY);
 
         next_frame().await
     }
