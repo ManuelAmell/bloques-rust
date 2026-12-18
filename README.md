@@ -10,9 +10,9 @@ Un proyecto para aprender Rust en equipo desde cero. Ya sabemos programar en C, 
 
 Usaremos **Rust estable y Macroquad** para el juego 2D. Cargo gestiona dependencias y pruebas. Usaremos rustfmt y Clippy para revisar el código y rust-analyzer en el editor.
 
-> **GitHub Flow** · Creen una rama por tarea desde `main` y abran un pull request hacia `main`. No hagan commits ni push directamente a la rama principal. Esperen la aprobación de otra persona antes de integrar.
+> **Flujo de trabajo** · Creen una rama por tarea desde `main` y hagan push solo a su rama mientras trabajan. Cuando la tarea esté lista y pasen las comprobaciones, intégrenla con un merge a `main` y publiquen. No usamos pull requests ni commits sueltos en `main`.
 
-Lean la [guía de colaboración](CONTRIBUTING.md) antes de editar. Incluye un ejemplo completo, los nombres de ramas y el proceso de publicación.
+Lean la [guía de colaboración](CONTRIBUTING.md) antes de editar. Incluye un ejemplo completo, los nombres de ramas, cómo integrar en `main` y el proceso de publicación.
 
 ## Primera sesión · 60 minutos
 
@@ -28,10 +28,8 @@ Toda la documentación del repositorio. Los enlaces están en la tabla de [Recor
 ```
 bloques-rust/
 ├── README.md                    # Punto de partida (este archivo)
-├── CONTRIBUTING.md              # GitHub Flow, ramas y PR
+├── CONTRIBUTING.md              # Ramas por tarea y merge a main
 ├── ROADMAP.md                   # Etapas de aprendizaje y construcción
-├── .github/
-│   └── pull_request_template.md # Plantilla que rellena cada PR
 └── docs/
     ├── arquitectura.md          # Dónde vive cada dato y casos de prueba
     ├── convenciones.md          # Estilo y normas de código
@@ -56,7 +54,6 @@ bloques-rust/
 | Convenciones y pruebas | [Convenciones](docs/convenciones.md) · [Pruebas](docs/testing.md) |
 | Términos y referencias útiles | [Glosario](docs/glosario.md) · [Recursos](docs/recursos.md) |
 | Por qué elegimos estas herramientas | [Decisiones técnicas](docs/decisiones.md) |
-| Cómo repartir tareas y revisar cambios | [Guía de colaboración](CONTRIBUTING.md) |
-| Qué incluir al abrir un PR | [Plantilla de pull request](.github/pull_request_template.md) |
+| Cómo repartir tareas e integrar cambios | [Guía de colaboración](CONTRIBUTING.md) |
 
 La primera entrega termina cuando podemos consultar un tablero desde pruebas sin abrir una ventana. La primera partida completa llega al final de la ruta.
