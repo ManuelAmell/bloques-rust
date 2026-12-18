@@ -1,6 +1,6 @@
 # Decisiones técnicas
 
-Registramos decisiones que afectan a todo el equipo. Una nota debe incluir fecha, decisión, motivo, alternativas consideradas y cuándo revisarla. Conversen el cambio en un issue o PR antes de reemplazar una decisión.
+Registramos decisiones que afectan a todo el equipo. Una nota debe incluir fecha, decisión, motivo, alternativas consideradas y cuándo revisarla. Conversen el cambio en un issue antes de reemplazar una decisión.
 
 ## 2026-12-15 · Macroquad como biblioteca gráfica
 
@@ -14,6 +14,15 @@ Registramos decisiones que afectan a todo el equipo. Una nota debe incluir fecha
 - **Decisión** · Mantener `main` como rama permanente. Las tareas usan ramas cortas y se integran por PR revisado.
 - **Motivo** · El equipo practica cambios pequeños y revisión entre compañeros con un flujo simple.
 - **Revisión** · Cambiar solo si el ritmo de publicación exige un flujo de versiones distinto.
+- **Estado** · Reemplazada el 2026-12-17 por «Ramas por tarea y merge directo a main».
+
+## 2026-12-17 · Ramas por tarea y merge directo a main
+
+- **Decisión** · Mantener `main` como rama permanente. Cada persona trabaja y hace push en su propia rama y, al terminar, integra la rama en `main` con un merge local y push. No se usan pull requests.
+- **Motivo** · Reducir la espera por aprobaciones y dar a cada integrante autonomía para integrar su trabajo.
+- **Límite** · Antes de integrar se trae `origin/main` a la rama y deben pasar `cargo fmt --check`, `cargo clippy` y `cargo test`. Nada de push forzado a `main`; los errores se deshacen con `git revert`.
+- **Alternativas** · GitHub Flow con PR revisado (la decisión anterior) y Git Flow con rama `develop`.
+- **Revisión** · Volver a exigir PR si `main` se rompe con frecuencia o si el equipo crece.
 
 ## 2026-12-17 · Estructura del juego
 
@@ -25,6 +34,7 @@ Registramos decisiones que afectan a todo el equipo. Una nota debe incluir fecha
 - **Decisión** · Se usarán valores del 0 al 6 para representar cada tetrominó presente en el juego, no se estará usando un enum ya que requiere extra funciones para su funcionamiento correcto.
 - **Motivo** ·Simplicidad.
 - **Revisión** ·Solo si realmente se quiere usar un enum.
+
 ## 2026-12-17 · Estados de rotación
 - **Decisión** · Se almacenará cada estado de rotación particular de cada bloque en un mapa que contiene cada coordenada respectiva.
 - **Motivo** · Si se implementaran rotaciones dinámicas tendriamos problemas rotando ciertos bloques que no contienen un centro adecuado.
