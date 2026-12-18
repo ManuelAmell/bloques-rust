@@ -13,4 +13,4 @@ La meta es aprender Rust construyendo un juego de rompecabezas de bloques que ca
 | 6. Pulido | Reinicio, menú y experiencia de juego | iteradores, refactorización y regresiones |
 | 7. Publicación | Versión etiquetada e instrucciones | compilaciones, notas y releases |
 
-El equipo puede ajustar las reglas en un issue antes de implementarlas. Una tarea está lista cuando tiene resultado reproducible, revisión de otra persona y documentación necesaria. Todo el código y pruebas se escriben manualmente.
+El equipo puede ajustar las reglas en un issue antes de implementarlas. Una tarea está lista cuando tiene resultado reproducible, pasa las comprobaciones, está integrada en `main` y tiene la documentación necesaria. Todo el código y pruebas se escriben manualmente.
