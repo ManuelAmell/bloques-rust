@@ -4,7 +4,6 @@ use macroquad::prelude::*;
 
 fn window_conf() -> Conf {
     Conf {
-        // resolucion de la ventana, cambiar o hacer window_resizable: false si quieren
         window_title: "Bloques_Rust".to_owned(),
         window_width: 600,
         window_height: 600,
@@ -17,13 +16,14 @@ async fn main() {
         let bg_color = Color::from_hex(0xf1f5c2);
         clear_background(bg_color);
 
+        // pruebas de instancia para los modulos grid y tetromino.
         let grid = Grid::new();
-        let tetromino = Tetromino::new(5);
+        let tetromino = Tetromino::new(6);
         grid.dibujar();
         tetromino.dibujar();
 
+        // placeholder de la interfaz.
         draw_text(">INTERFAZ<", 350., 200., 50., DARKGRAY);
-
         draw_text("<- JUEGO", 350., 300., 50., DARKGRAY);
 
         next_frame().await
