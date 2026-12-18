@@ -5,7 +5,7 @@
 //L, //4
 //S, //5
 //Z, //6
-// "por que no un enum?" no puedes comparar un usize directo al enum
+// "por que no un enum?" no puedes comparar un usize directo al enum.
 
 use macroquad::color::{BLUE, Color, GREEN, ORANGE, PURPLE, RED, SKYBLUE, YELLOW};
 use macroquad::prelude::draw_rectangle;
@@ -19,8 +19,6 @@ pub struct Tetromino {
 }
 
 impl Tetromino {
-    //cada bloque tiene 4 estados de rotacion, aqui se guardan las coord de estos estados
-    // inshallah this code shall run
     pub fn new(tipo_tetromino: u8) -> Self {
         Tetromino {
             tipo: tipo_tetromino,
